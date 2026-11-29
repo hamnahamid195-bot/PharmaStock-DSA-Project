@@ -19,7 +19,7 @@ The main goal of this project is not fancy screens. It is to show that we unders
 
 ---
 
-## 2. The Business Problem (in simple words)
+## 2. The Business Problem 
 
 Imagine a pharmacy company with a main pharmacy and four branches. Every day it must:
 
